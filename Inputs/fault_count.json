@@ -1,0 +1,8 @@
+{"ts": "2026-11-22T01:02:11Z", "node": "gpu-h100-017", "gpu": 3, "event": "xid", "code": 79}
+{"ts": "2026-11-22T01:05:40Z", "node": "gpu-h100-004", "gpu": 1, "event": "ecc_dbe"}
+{"ts": "2026-11-22T01:06:02Z", "node": "gpu-h100-004", "gpu": 1, "event": "xid", "code": 48}
+{"ts": "2026-11-21T22:10:00Z", "node": "gpu-h100-009", "gpu": 0, "event": "thermal"}
+{"ts": "2026-11-22T02:15:33Z", "node": "gpu-h100-004", "gpu": 1, "event": "xid", "code": 63}
+{"ts": "2026-11-22T02:20:00Z", "node": "gpu-h100-022", "gpu": 5, "event": "ok"}
+{this is not json
+{"ts": "2026-11-22T03:00:00Z", "node": "gpu-h100-009", "gpu": 2, "event": "thermal"}
